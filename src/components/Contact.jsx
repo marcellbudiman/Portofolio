@@ -1,5 +1,4 @@
-import { useState } from 'react'
-import { Mail, MapPin, Linkedin, Instagram } from 'lucide-react'
+import { Mail, MapPin, Phone, Linkedin, Instagram } from 'lucide-react'
 
 const Contact = ({ darkMode }) => {
   const theme = {
@@ -19,6 +18,12 @@ const Contact = ({ darkMode }) => {
       label: 'Email',
       value: 'marcellbudiman20@gmail.com',
       href: 'https://mail.google.com/mail/?view=cm&to=marcellbudiman20@gmail.com',
+    },
+    {
+      icon: <Phone className="w-5 h-5" />,
+      label: 'Phone',
+      value: '0877-7248-7592',
+      href: 'tel:+6287772487592',
     },
     {
       icon: <MapPin className="w-5 h-5" />,

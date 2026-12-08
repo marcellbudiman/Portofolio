@@ -105,12 +105,21 @@ const Hero = ({ darkMode }) => {
 
             {/* Heading */}
             <h1
-              className={`title-font text-3xl sm:text-4xl lg:text-5xl mb-4 font-bold ${theme.textPrimary}`}
+              className={`title-font text-3xl sm:text-4xl lg:text-5xl mb-3 font-bold ${theme.textPrimary}`}
               data-aos='fade-up'
               data-aos-delay='500'
             >
               Hi, I'm Marcell Budiman
             </h1>
+
+            {/* Subtitle */}
+            <p
+              className='text-base sm:text-lg lg:text-xl font-semibold text-orange-500 mb-4'
+              data-aos='fade-up'
+              data-aos-delay='600'
+            >
+              Backend Developer &amp; B2B E-Commerce Operations
+            </p>
 
             {/* Description */}
             {/* <p
@@ -120,7 +129,7 @@ const Hero = ({ darkMode }) => {
             >
               I am a Bachelor of Information System from Tarumanagara University,
               who is interested in database management, optimizing queries, automation,
-              and managing high-volume data. My work experience includes being a intern backend developer at PT. Pharos Indonesia,
+              and managing high-volume data. My work experience includes being a intern backend developer intern at PT. Pharos Indonesia,
               lab instructor in 5 subjects at Tarumanagara University an involvement in Jakarta Fair Kemayoran 2022 as a cashier.
             </p> */}
 

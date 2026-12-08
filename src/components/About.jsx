@@ -6,57 +6,83 @@ const About = ({ darkMode }) => {
     'Query Optimization',
     'API Development',
     'Data Automation',
+    'Magento 2',
+    'SEO',
   ]
 
   const programmingLanguages = [
     'Python',
-    'Django Query',
-    'PostgreSQL',
+    'PHP',
+    'Java',
     'SQL',
+    'JavaScript',
+    'HTML',
+    'CSS',
+  ]
+
+  const frameworksAndDatabases = [
+    'Django',
+    'Magento 2',
+    'PostgreSQL',
+    'Oracle Database',
+    'PL/SQL',
   ]
 
   const experiences = [
     {
+      title: 'B2B Web E-Commerce Operations',
+      company: 'PT Lautan Luas Tbk',
+      period: 'Apr 2026 – Present',
+      detail: [
+        'Managed B2B customer account administration and platform configurations within Magento 2 to ensure data accuracy and completeness.',
+        'Monitored and maintained data synchronization between Magento 2 and SAP ERP to ensure seamless order, inventory, and customer data integration.',
+        'Executed UI adjustments, regular Quality Assurance (QA) testing, and operational/performance reporting to enhance user experience and site reliability.',
+        'Managed technical SEO configurations and Google Search Console integration to improve search engine visibility and indexing performance.',
+      ],
+    },
+    {
       title: 'Backend Developer',
-      company: 'PT. Pharos Indonesia',
+      company: 'PT Pharos Indonesia',
       period: 'Jan 2025 – Jan 2026',
-     //  type: 'Internship',
       detail: [
-        'Designed and implemented scalable database models to manage high-volume data, performing query optimization to ensure maximum performance efficiency.',
-        'Developed automation systems for complex data processing tasks to minimize manual intervention and accelerate operational workflows.',
-        'Built and maintained APIs and backend processes to support web development, ensuring the system architecture is scalable for long-term business growth.',
-        'Responsible for developing and improving websites that impact system stability, ease of use, and operational efficiency.',
-        'Applied Object-Oriented Programming (OOP) principles to create dynamic and structured codebases, significantly enhancing code maintainability.',
-        'Performed troubleshooting and debugging to resolve technical issues and ensure optimal system stability and functionality.',
+        'Designed and implemented scalable relational database models for high-volume data, performing SQL query optimization to maximize system efficiency.',
+        'Built automated data-processing workflows to minimize manual intervention and accelerate operational turnaround.',
+        'Developed and maintained backend APIs and services using Object-Oriented Programming (OOP) principles for long-term scalability and maintainability.',
+        'Conducted root-cause troubleshooting and debugging across backend services to ensure production stability.',
       ],
     },
     {
       title: 'Lab Instructor',
       company: 'Tarumanagara University',
-      period: 'Aug 2024 – Dec 2024',
-     //  type: 'Part-time',
-      subjects: 'Object Based Programming · Oracle DBA · Web Development',
+      period: 'Feb 2024 – Dec 2024',
+      subjects: 'Object-Based Programming · Oracle DBA · Web Development · Database Design & Management · Applied Statistics',
       detail: [
-        'Object Based Programming: Used Java as a backend to handle data processing, integrated with HTML, CSS and JavaScript to build the UI.',
-        'Oracle Database Administrator: Taught Oracle database management and administration using Linux, SQL programming, installation, and configuration.',
-        'Web Development: Used PHP as a backend connected with HTML and CSS to build the user interface.',
-      ],
-    },
-    {
-      title: 'Lab Instructor',
-      company: 'Tarumanagara University',
-      period: 'Jan 2025 – Jan 2026',
-     //  type: 'Part-time',
-      subjects: 'Applied Statistics · Database Design & Management',
-      detail: [
-        'Applied Statistics: Assisted lecturers in teaching applied statistical methods, including data processing and statistical inference.',
-        'Database Design & Management: Assisted lecturers in teaching database design and management with PL/SQL.',
+        'Object-Based Programming (Java): Guided students in building Java backend data-processing logic integrated with HTML, CSS, and JavaScript UIs.',
+        'Oracle Database Administrator: Instructed students on installing, configuring, and administering Oracle Databases on Linux using SQL.',
+        'Web Development (PHP): Taught foundational full-stack web development connecting PHP backends and databases with HTML and CSS frontends.',
+        'Database Design & Management (PL/SQL): Assisted in teaching relational database modeling, normalization, and PL/SQL programming.',
+        'Applied Statistics: Supported coursework on data processing, statistical inference, and quantitative analysis.',
       ],
     },
   ]
 
+  const organizations = [
+    {
+      title: 'I/O Festival, BEM FTI Tarumanagara University',
+      role: 'Support & Logistics Division',
+      period: '2024',
+      detail: 'Collaborated with cross-functional committees to procure, prepare, and manage technical and logistical equipment throughout the event.',
+    },
+    {
+      title: 'New Student Admission, BEM Tarumanagara University',
+      role: 'Event Division',
+      period: '2023',
+      detail: 'Planned and coordinated event schedules and on-site execution to ensure smooth program delivery.',
+    },
+  ]
+
   const stats = [
-    { value: '1+', label: 'Years Work Experience' },
+    { value: '2+', label: 'Years Experience' },
   ]
 
   const theme = {
@@ -101,7 +127,7 @@ const About = ({ darkMode }) => {
 
           {/* Tags */}
           <div className="flex flex-wrap gap-2">
-            {['Information System', 'Backend Developer', 'Database', 'Data Engineer'].map((tag) => (
+            {['Information Systems', 'Backend Developer', 'B2B E-Commerce Operations', 'Database & Automation'].map((tag) => (
               <span key={tag} className={`text-xs font-semibold px-3 py-1 rounded-full ${theme.tag}`}>
                 {tag}
               </span>
@@ -114,15 +140,15 @@ const About = ({ darkMode }) => {
               Marcell Budiman
             </h3>
             <p className={`leading-relaxed ${theme.textSecondary}`}>
-              A passionate Bachelor of Information System graduate from Tarumanagara University with GPA 3.90. I have
-              deep interest in <span className="text-orange-500 font-medium">backend developer</span>, database management,
-              query optimization, and data automation. I thrive on solving complex data challenges
-              and building efficient backend systems.
+              Information Systems graduate from Tarumanagara University (GPA 3.90/4.00) with a strong interest in{' '}
+              <span className="text-orange-500 font-medium">database management</span>, query optimization, automation,
+              and managing high-volume data.
             </p>
             <p className={`leading-relaxed mt-3 ${theme.textSecondary}`}>
-              My journey includes interning as a <span className="text-orange-500 font-medium">backend developer</span> at
-              PT. Pharos Indonesia, teaching as a lab instructor across 5 university subjects,
-              and contributing to Jakarta Fair Kemayoran 2022.
+              Currently working in <span className="text-orange-500 font-medium">B2B Web E-Commerce Operations</span> at
+              PT Lautan Luas Tbk, handling Magento 2, SAP ERP data integration, and SEO. Previously worked as a{' '}
+              <span className="text-orange-500 font-medium">Backend Developer</span> Intern at PT Pharos Indonesia and as a
+              Lab Instructor for 5 subjects at Tarumanagara University.
             </p>
           </div>
 
@@ -162,6 +188,19 @@ const About = ({ darkMode }) => {
             </div>
           </div>
 
+          {/* Frameworks & Databases */}
+          <div>
+            <h4 className={`text-sm font-semibold uppercase tracking-widest mb-3 ${theme.textMuted}`}>Frameworks &amp; Databases</h4>
+            <div className="flex flex-wrap gap-2">
+              {frameworksAndDatabases.map((item, i) => (
+                <span key={item} data-aos="fade-left" data-aos-delay={450 + i * 60}
+                  className={`text-xs font-semibold px-3 py-1 rounded-full ${darkMode ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30' : 'bg-amber-100 text-amber-700'}`}>
+                  {item}
+                </span>
+              ))}
+            </div>
+          </div>
+
           {/* Experience Timeline */}
           <div>
             <h4 className={`text-sm font-semibold uppercase tracking-widest mb-6 ${theme.textMuted}`}>Experience</h4>
@@ -190,12 +229,11 @@ const About = ({ darkMode }) => {
                             <p className={`text-xs mt-0.5 italic ${theme.textMuted}`}>{exp.subjects}</p>
                           )}
                         </div>
-                        {/* <div className="flex flex-col items-end gap-1">
+                        <div className="flex flex-col items-end gap-1">
                           <span className={`text-xs px-2.5 py-1 rounded-full font-medium ${theme.typeBadge}`}>
-                            {exp.type}
+                            {exp.period}
                           </span>
-                          <span className={`text-xs ${theme.textMuted}`}>{exp.period}</span>
-                        </div> */}
+                        </div>
                       </div>
 
                       {/* divider */}
@@ -214,6 +252,61 @@ const About = ({ darkMode }) => {
                   </div>
                 ))}
               </div>
+            </div>
+          </div>
+
+          {/* Education */}
+          <div>
+            <h4 className={`text-sm font-semibold uppercase tracking-widest mb-4 ${theme.textMuted}`}>Education</h4>
+            <div className={`rounded-2xl border p-5 ${theme.expCard} shadow-sm`} data-aos="fade-up">
+              <div className="flex flex-wrap items-start justify-between gap-2 mb-1">
+                <div>
+                  <p className={`font-bold text-base ${theme.textPrimary}`}>Tarumanagara University</p>
+                  <p className="text-orange-500 text-sm font-medium">Bachelor of Information Systems</p>
+                </div>
+                <span className={`text-xs px-2.5 py-1 rounded-full font-medium ${theme.typeBadge}`}>
+                  2022 – 2025
+                </span>
+              </div>
+              <div className={`my-3 h-px ${theme.timelineLine}`} />
+              <ul className="flex flex-col gap-1.5">
+                <li className="flex items-start gap-2">
+                  <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-orange-400" />
+                  <p className={`text-xs leading-relaxed ${theme.textSecondary}`}>
+                    <strong className={theme.textPrimary}>GPA:</strong> 3.90 / 4.00
+                  </p>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-orange-400" />
+                  <p className={`text-xs leading-relaxed ${theme.textSecondary}`}>
+                    <strong className={theme.textPrimary}>Undergraduate Thesis:</strong> Itinerary Recommendation System using Particle Swarm Optimization (PSO) Algorithm.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Organizational & Event Experience */}
+          <div>
+            <h4 className={`text-sm font-semibold uppercase tracking-widest mb-4 ${theme.textMuted}`}>
+              Organizational &amp; Event Experience
+            </h4>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {organizations.map((org, i) => (
+                <div key={i} className={`rounded-2xl border p-5 ${theme.expCard} shadow-sm`} data-aos="fade-up" data-aos-delay={i * 100}>
+                  <div className="flex flex-wrap items-start justify-between gap-2 mb-1">
+                    <div>
+                      <p className={`font-bold text-sm ${theme.textPrimary}`}>{org.title}</p>
+                      <p className="text-orange-500 text-xs font-medium">{org.role}</p>
+                    </div>
+                    <span className={`text-xs px-2.5 py-1 rounded-full font-medium ${theme.typeBadge}`}>
+                      {org.period}
+                    </span>
+                  </div>
+                  <div className={`my-3 h-px ${theme.timelineLine}`} />
+                  <p className={`text-xs leading-relaxed ${theme.textSecondary}`}>{org.detail}</p>
+                </div>
+              ))}
             </div>
           </div>
 
